@@ -2,6 +2,17 @@
 
 本项目包含 **《东京夜空激战 · 通用 AR 眼镜版》** 游戏本体，以及运行前必备的 **Spacedesk · XREAL Air 2 Ultra 6DoF + 23关节裸手追踪空间底座**。
 
+1  # 🕶️ 东京夜空激战 · 通用 AR 眼镜版 & Air 2 Ultra 6DoF 空间底座
+2  
+3  本项目包含 **《东京夜空激战 · 通用 AR 眼镜版》** 游戏本体，以及运行前必备的 **Spacedesk · XREAL Air 2 Ultra 6DoF + 23关节裸手追踪空间底座**。
+4  
+5  [![全息 6DoF AR 游戏实机演示](https://img.youtube.com/vi/UG5XbWIsIgY/maxresdefault.jpg)](https://www.youtube.com/watch?v=UG5XbWIsIgY)
+6  
+7  ▶️ **点击观看实机演示（YouTube）**：[全息 6DoF AR 游戏实机演示 | Holographic 6DoF Game on Xreal](https://www.youtube.com/watch?v=UG5XbWIsIgY)
+8  
+9  > [!IMPORTANT]
+10 > 由于安装包体积较大（底座约 `282 MB`，游戏约 `375 MB`），请前往本仓库右侧（手机端滑到底部）的 **[Releases（发行版）](../../releases)** 页面下载两个 `.apk` 安装包！
+
 > [!IMPORTANT]
 > 由于安装包体积较大（底座约 `282 MB`，游戏约 `375 MB`），请前往本仓库右侧（手机端滑到底部）的 **[Releases（发行版）](../../releases)** 页面下载两个 `.apk` 安装包！
 
